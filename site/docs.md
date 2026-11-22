@@ -30,6 +30,24 @@ astro uses the ANSI 16 colors set for your terminal emulator
 red, blue, green, yellow, white and black. if you want to change the  
 colors, change those in your terminal settings.   
 
+## aspect and conjunction find
+
+acceptable sign names  
+
+cancer, leo, virgo, libra, scorpio, sagittarius,  
+capricorn, aquarius, pisces, aries, taurus, gemini  
+can, leo, vir, lib, sco, sag,  
+cap, aqu, pis, ari, tau, gem  
+
+acceptable planet names  
+
+saturn, jupiter, mars, sun, venus, mercury, moon  
+south node, north node, pluto, uranus, neptune  
+sa, ju, ma, su, ve, me, mo,  
+so, no, pl, ur, ne  
+
+aspect and orb is in degrees  
+
 ## contribution guidelines
 
 - snake_case, MACRO in all caps

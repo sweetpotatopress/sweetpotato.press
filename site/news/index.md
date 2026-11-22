@@ -8,6 +8,10 @@ x-toc-enable: true
 
 Subscribe to RSS: [feed.xml](feed.xml)
 
+[aspect and conjunction finder](/news/find.md){.title}
+[22 November 2026]{.date}
+
+
 [house systems!](/news/houses.md){.title}
 [19 November 2026]{.date}
 
