@@ -16,13 +16,14 @@ come say hi on [libera.chat](https://libera.chat) channel #astro
 ![birth chart drawn with astro](../img/astro.png)  
 
 ## contribution guidelines
-
 - snake_case, MACRO in all caps
 - no strcpy
 - no continue. 
 - no typedef  
 - brackets on their own line  
-- must compile on both bsd and linux  
 - a sense of love  
+- must compile on both bsd and linux  
+- if building on linux, test with the command below.  
+`make CFLAGS="-O1 -g -fno-omit-frame-pointer -fanalyzer -fsanitize=address,undefined,leak,float-divide-by-zero"`
 
 ---

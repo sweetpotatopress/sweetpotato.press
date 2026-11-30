@@ -55,8 +55,10 @@ aspect and orb is in degrees
 - no continue. 
 - no typedef  
 - brackets on their own line  
-- must compile on both bsd and linux  
 - a sense of love  
+- must compile on both bsd and linux  
+- if building on linux, test with the command below.  
+`make CFLAGS="-O1 -g -fno-omit-frame-pointer -fanalyzer -fsanitize=address,undefined,leak,float-divide-by-zero"`
 
 ## 0 aligned swiss ephemeris
 
