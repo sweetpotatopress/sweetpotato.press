@@ -11,6 +11,8 @@ home of free astrology software *astro*
 astro is simple, terminal based, astrology software for linux and bsd systems including 
 chart animation, transits, synastry, zodiacal releasing, solar returns, saving/loading charts, realtime updates, up to 10 concurrent charts, and more. the data is easily accessible, front and center, for fast reading and delineations, in a compact form factor to easily work with desktop environment windows or window manager scratchpads.
 
+[instructions for easier use of astro here](docs.md)
+
 come say hi on [libera.chat](https://libera.chat) channel #astro
 
 ![birth chart drawn with astro](../img/astro.png)  
