@@ -3,37 +3,27 @@ title: likes
 x-toc-enable: false
 ---
 
+## astrology links
+- software  
+[aspectarian](https://aspectarian.com/about)
+[aries](https://www.aries.sh/)
+- social media  
+[third house social](https://thirdhousesocial.com)
+- data bank
+[astro data-bank](https://www.astro.com/astro-databank/Main_Page)
+- swiss ephemeris
+[swiss ephemeris](https://github.com/aloistr/swisseph)
+
 ## good books
 
-I would reccommend starting with secondary  
-lit when getting into ancient astrology.  
+- Demetra George "Ancient Astrology: in theory & practice" volume 1 & 2   
+- Vettius valens Anthologies.  
 
-### Demetra George "Ancient Astrology: in theory & practice" volume 1 & 2   
-these titles offer a substatial foundation to build upon,  
-every chapter comes with  
-practices that cement the techniques  
-into ones mind quite nicely, as well  
-as giving one incredible insight to   
-their own chart.   
+- Dorian Gieseler Greenbaum - "the Daimon in hellenistic astrology"  
 
-an excellent introduction to the  
-field for a serious practitioner.   
+- Martin Gansten "Primary Directions"  
 
-### Vettius valens Anthologies.  
-the pdf is available for free, legally!  
-cuts straight the point. he lays out the   
-details quite nicely  
-he was a practicing astrologer himself  
+- firmicus maternus "Mathesis"  
 
-### Dorian Gieseler Greenbaum - "the Daimon in hellenistic astrology"  
-incredible book beyond speaking. go read it.  
-  
-
-### Martin Gansten "Primary Directions"  
-makes primary directions easy!  
-
-### firmicus maternus "Mathesis"  
-this book is an excellent  
-introduction. an incredible  
-compendium that covers the basics well.   
+- abu mashar - on the revolutions of the years 
 
