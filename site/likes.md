@@ -27,3 +27,10 @@ x-toc-enable: false
 
 - abu mashar - on the revolutions of the years 
 
+- the C programming language 2nd edition
+
+## software
+
+[ncurses howto](https://tldp.org/HOWTO/NCURSES-Programming-HOWTO/)  
+[nextvi text editor](https://github.com/kyx0r/nextvi)  
+
