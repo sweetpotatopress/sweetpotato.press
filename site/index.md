@@ -5,7 +5,7 @@ x-toc-enable: false
 
 home of free astrology software *astro*  
 [available on codeberg](https://codeberg.org/yamlynn/astro)  
-[available on github](https://github.com/sweetpotatopress/astro)  
+[mirror on github](https://github.com/sweetpotatopress/astro)  
 ---
 
 astro is simple, terminal based, astrology software for linux and bsd systems including 
