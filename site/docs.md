@@ -60,12 +60,17 @@ aspect and orb is in degrees
 - if building on linux, test with the command below.  
 `make CFLAGS="-O1 -g -fno-omit-frame-pointer -fanalyzer -fsanitize=address,undefined,leak,float-divide-by-zero"`
 
-## 0 aligned swiss ephemeris
+## 0 indexed swiss ephemeris
 
 if youre familiar with the swiss ephemeris  
 you will know its house calculations are   
-all 1 aligned. i changed that, all swe_  
+all 1 indexed. i changed that, all swe_  
 functions are 0 aligned in astro. that is  
 house 1 = 0, 2 = 1, etc.   
+
+in the spirit of choice, the deprecated 0 indexed swiss ephemeris 2.10.04 is available here  
+[on codeberg](https://codeberg.org/yamlynn/swisseph2)  
+i dont know why anyone would choose to use it over 3, already packaged with astro,  
+which runs smoother and has a longer time range. but its there for now.   
 
 ---

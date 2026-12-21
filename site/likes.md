@@ -8,7 +8,6 @@ x-toc-enable: false
 - Demetra George "Ancient Astrology: in theory & practice" volume 1 & 2   
 - Vettius valens Anthologies.  
 - Dorian Gieseler Greenbaum - "the Daimon in hellenistic astrology"  
-- Martin Gansten "Primary Directions"  
 - firmicus maternus "Mathesis"  
 - abu mashar - on the revolutions of the years   
 - the C programming language 2nd edition  
@@ -27,4 +26,4 @@ i code astro with this
 [third house social](https://thirdhousesocial.com)  
   
 [astro data-bank](https://www.astro.com/astro-databank/Main_Page)  
-[swiss ephemeris](https://github.com/aloistr/swisseph)  
+[swiss ephemeris](https://github.com/aloistr/swisseph3)  
