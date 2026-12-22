@@ -20,10 +20,5 @@ taught me how to use ncurses. rather simple!
 [nextvi text editor](https://github.com/kyx0r/nextvi)  
 i code astro with this  
 
-### astrology links
-[aspectarian](https://aspectarian.com/about)  
-[aries](https://www.aries.sh/)  
-[third house social](https://thirdhousesocial.com)  
-  
-[astro data-bank](https://www.astro.com/astro-databank/Main_Page)  
 [swiss ephemeris](https://github.com/aloistr/swisseph3)  
+the greatest gift ever given to humanity  
