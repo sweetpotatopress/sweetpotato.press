@@ -48,6 +48,11 @@ so, no, pl, ur, ne
 
 aspect and orb is in degrees  
 
+## fixed stars
+
+currently there are 33 available fixed stars in astro, the selection of what draws can be toggled in the default config. pressing 'c'  
+edit ui.c .pl_sym star names if wanting different selection of stars, check the swisseph sefstars_dat files for acceptable names, though most are what you would expect. it takes lowercase names.  
+
 ## contribution guidelines
 
 - snake_case, MACRO in all caps
