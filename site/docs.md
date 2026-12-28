@@ -32,6 +32,9 @@ colors, change those in your terminal settings.
 
 ## aspect and conjunction find
 
+leave sign empty for all signs  
+fill one to restrict to a single sign, both for aspects between  
+
 acceptable sign names  
 
 cancer, leo, virgo, libra, scorpio, sagittarius,  
