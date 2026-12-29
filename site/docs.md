@@ -81,4 +81,8 @@ in the spirit of choice, the deprecated 0 indexed swiss ephemeris 2.10.04 is ava
 i dont know why anyone would choose to use it over 3, already packaged with astro,  
 which runs smoother and has a longer time range. but its there for now.   
 
+## vedic / joytish astrology
+
+currently there is no plan to integrate its techniques into astro. this is due to a large respect for the system and its practitioners. i have not studied their art nor do i have anyone close to me who has. due to that, i do not feel comfortable adding its techniques as i would not be able to maintain them. someday this may change, if the right circumstances arise. :)  
+
 ---
