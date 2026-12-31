@@ -20,7 +20,7 @@ find astro
 - press i to open the input data menu
 - search for your city
 - draw the chart
-- press c to open config
+- press shift + c to open config
 - press tab to fill config automatically.
 - press enter to save, setting the defaults for each open of astro
 
@@ -30,7 +30,9 @@ astro uses the ANSI 16 colors set for your terminal emulator
 red, blue, green, yellow, white and black. if you want to change the  
 colors, change those in your terminal settings.   
 
-## aspect and conjunction find
+## aspect and sign ingress find
+
+press f to enter the 'find' menu  
 
 leave sign empty for all signs  
 fill one to restrict to a single sign, both for aspects between  
@@ -53,7 +55,7 @@ aspect and orb is in degrees
 
 ## fixed stars
 
-currently there are 33 available fixed stars in astro, the selection of what draws can be toggled in the default config. pressing 'c'  
+currently there are 33 available fixed stars in astro, the selection of what draws can be toggled in the default config. pressing shift + c  
 edit ui.c .pl_sym star names if wanting different selection of stars, check the swisseph sefstars_dat files for acceptable names, though most are what you would expect. it takes lowercase names.  
 
 ## contribution guidelines
@@ -70,10 +72,8 @@ edit ui.c .pl_sym star names if wanting different selection of stars, check the 
 
 ## 0 indexed swiss ephemeris
 
-if youre familiar with the swiss ephemeris  
-you will know its house calculations are   
-all 1 indexed. i changed that, all swe_  
-functions are 0 aligned in astro. that is  
+if youre familiar with the swiss ephemeris you will know its house calculations are
+all 1 indexed. i changed that, all swe_ functions are 0 aligned in astro. that is
 house 1 = 0, 2 = 1, etc.   
 
 in the spirit of choice, the deprecated 0 indexed swiss ephemeris 2.10.04 is available here  
