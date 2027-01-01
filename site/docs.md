@@ -81,6 +81,6 @@ which runs smoother and has a longer time range. but its there for now.
 
 ## vedic / joytish astrology
 
-currently there is no plan to integrate its techniques into astro. this is due to a large respect for the system and its practitioners. i have not studied their art nor do i have anyone close to me who has. due to that, i do not feel comfortable adding its techniques as i would not be able to maintain them. someday this may change, if the right circumstances arise. :)  
+currently there is no plan to integrate its techniques into astro. this is due to a large respect for the system and its practitioners. i have not studied or practiced their art nor do i have anyone close to me who has. due to that, i do not feel comfortable adding its techniques as i would not be able to maintain them. someday this may change, if the right circumstances arise. :)  
 
 ---
