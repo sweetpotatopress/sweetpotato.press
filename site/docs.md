@@ -61,8 +61,6 @@ edit ui.c .pl_sym star names if wanting different selection of stars, check the 
 ## contribution guidelines
 
 - snake_case, MACRO in all caps
-- no strcpy
-- no continue. 
 - no typedef  
 - brackets on their own line  
 - a sense of love  

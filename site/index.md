@@ -19,8 +19,6 @@ come say hi on [libera.chat](https://libera.chat) channel #astro
 
 ## contribution guidelines
 - snake_case, MACRO in all caps
-- no strcpy
-- no continue. 
 - no typedef  
 - brackets on their own line  
 - a sense of love  
